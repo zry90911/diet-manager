@@ -1,0 +1,8 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/BodyData",
+    "pages/DietPlan",
+    "pages/Settings"
+  ]
+}
